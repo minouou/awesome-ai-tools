@@ -424,7 +424,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Audify AI](https://audify-ai.ahmedtokyo.com) - User-friendly platform for voice synthesis with customizable options and instructions, making it versatile for both developers and creatives.
 - [TTS WebUI](https://github.com/rsxdalv/tts-generation-webui) - Open Source generative AI App for voice and music, supporting 15+ TTS models.
 - [AInterview.space](https://ainterview.space) – Create AI-hosted podcast interviews. Choose a topic, and Joe (the AI host) will research, host the interview, and generate your episode as audio or video.
-
+- [AudioSmith](https://actnow.dev/audiosmith) - Open-source (AGPL-3.0) local Apple Silicon (MLX) macOS studio for text-to-speech, voice cloning, audiobooks, dubbing, and transcription ([GitHub](https://github.com/hehehai/AudioSmith)).
 
 ### AI Music Generators
 
