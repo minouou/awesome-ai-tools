@@ -189,6 +189,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 for autonomous virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 
 ### Meeting assistants
